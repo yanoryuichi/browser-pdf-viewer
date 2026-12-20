@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
+  <title id="title">Browser PDF Viewer の概要</title>
+  <desc id="desc">PDF ファイルをダブルクリックすると、ランチャーが Edge または Chrome を起動し、タブやアドレスバーのない閲覧ウィンドウで PDF を表示する流れを示した図。</desc>
+  <defs>
+    <symbol id="pdf-icon" viewBox="0 0 256 256">
+      <path d="M46 22 H168 L213 66 V233 H46 Z" fill="#fff" stroke="#25262B" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M168 22 V66 H213 Z" fill="#E4E7F0" stroke="#25262B" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="24" y="80" width="208" height="112" rx="5" fill="#B0263E"/>
+      <rect x="96" y="116" width="64" height="16" fill="#fff"/>
+      <rect x="96" y="148" width="48" height="16" fill="#fff"/>
+    </symbol>
+    <symbol id="app-icon" viewBox="0 0 256 256">
+      <rect x="20" y="39" width="216" height="178" rx="20" fill="#fff" stroke="#25262B" stroke-width="7"/>
+      <path d="M20 59 A20 20 0 0 1 40 39 H216 A20 20 0 0 1 236 59 V80 H20 Z" fill="#25262B"/>
+      <rect x="196" y="52" width="16" height="16" fill="#fff"/>
+      <rect x="92" y="100" width="72" height="88" rx="5" fill="#B0263E"/>
+      <rect x="104" y="124" width="48" height="14" fill="#fff"/>
+      <rect x="104" y="152" width="36" height="14" fill="#fff"/>
+    </symbol>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#8A8F99"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1B1F2A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <style>
+    text { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", "Hiragino Sans", "Noto Sans JP", sans-serif; fill: #25262B; }
+    .headline { font-size: 22px; font-weight: 700; }
+    .step { font-size: 15px; font-weight: 700; }
+    .note { font-size: 13px; fill: #5B616E; }
+    .file { font-size: 14px; }
+    .win-title { font-size: 13px; fill: #fff; }
+    .callout { font-size: 13px; font-weight: 700; fill: #B0263E; }
+  </style>
+
+  <rect width="960" height="400" rx="16" fill="#F6F7F9"/>
+
+  <text class="headline" x="480" y="50" text-anchor="middle">PDF をダブルクリックするだけで、タブもアドレスバーもないウィンドウで開く</text>
+
+  <!-- Step 1: PDF file -->
+  <g transform="translate(70 110)">
+    <rect x="-10" y="-6" width="140" height="150" rx="6" fill="#E3ECF8" stroke="#7FA6DA" stroke-dasharray="3 3"/>
+    <use href="#pdf-icon" x="10" y="0" width="100" height="100"/>
+    <text class="file" x="60" y="126" text-anchor="middle">sample.pdf</text>
+  </g>
+  <text class="step" x="130" y="300" text-anchor="middle">① PDF を開く</text>
+  <text class="note" x="130" y="322" text-anchor="middle">ダブルクリック・</text>
+  <text class="note" x="130" y="340" text-anchor="middle">ファイル選択・コマンドライン</text>
+
+  <line x1="220" y1="180" x2="268" y2="180" stroke="#8A8F99" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: Launcher -->
+  <g transform="translate(286 120)">
+    <use href="#app-icon" x="0" y="0" width="110" height="110"/>
+  </g>
+  <text class="step" x="341" y="300" text-anchor="middle">② ランチャーが起動</text>
+  <text class="note" x="341" y="322" text-anchor="middle">Edge / Chrome を</text>
+  <text class="note" x="341" y="340" text-anchor="middle">アプリモードで呼び出し</text>
+
+  <line x1="414" y1="180" x2="462" y2="180" stroke="#8A8F99" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Viewer window -->
+  <g transform="translate(484 84)" filter="url(#shadow)">
+    <rect width="410" height="250" rx="6" fill="#323232"/>
+    <path d="M0 6 A6 6 0 0 1 6 0 H404 A6 6 0 0 1 410 6 V28 H0 Z" fill="#1F6FC5"/>
+    <use href="#pdf-icon" x="8" y="5" width="18" height="18"/>
+    <text class="win-title" x="32" y="19">sample.pdf</text>
+    <g stroke="#fff" stroke-width="1.5" fill="none">
+      <line x1="346" y1="14" x2="356" y2="14"/>
+      <rect x="370" y="9" width="9" height="9"/>
+      <path d="M392 9 L401 18 M401 9 L392 18"/>
+    </g>
+    <!-- PDF toolbar -->
+    <rect y="28" width="410" height="30" fill="#3B3B3B"/>
+    <g stroke="#E6E6E6" stroke-width="1.5" fill="none" stroke-linecap="round">
+      <path d="M12 38 H24 M12 43 H24 M12 48 H24"/>
+      <path d="M40 37 L45 49 L50 37"/>
+      <path d="M64 37 H74 M69 37 V49"/>
+      <path d="M150 43 H160"/>
+      <path d="M176 43 H186 M181 38 V48"/>
+      <rect x="200" y="36" width="20" height="14" rx="2" fill="#2A2A2A"/>
+      <circle cx="342" cy="42" r="5"/>
+      <path d="M346 46 L350 50"/>
+      <rect x="362" y="38" width="12" height="9" rx="1"/>
+      <circle cx="390" cy="43" r="1" fill="#E6E6E6"/>
+      <circle cx="395" cy="43" r="1" fill="#E6E6E6"/>
+      <circle cx="400" cy="43" r="1" fill="#E6E6E6"/>
+    </g>
+    <text x="210" y="47" text-anchor="middle" style="font-size:10px;fill:#E6E6E6">1</text>
+    <!-- Page -->
+    <rect x="90" y="68" width="230" height="182" fill="#fff"/>
+    <rect x="112" y="88" width="120" height="10" rx="2" fill="#B0263E"/>
+    <g fill="#C9CDD4">
+      <rect x="112" y="112" width="186" height="6" rx="2"/>
+      <rect x="112" y="126" width="176" height="6" rx="2"/>
+      <rect x="112" y="140" width="186" height="6" rx="2"/>
+      <rect x="112" y="154" width="140" height="6" rx="2"/>
+      <rect x="112" y="178" width="186" height="6" rx="2"/>
+      <rect x="112" y="192" width="168" height="6" rx="2"/>
+      <rect x="112" y="206" width="120" height="6" rx="2"/>
+    </g>
+  </g>
+  <text class="step" x="689" y="366" text-anchor="middle">③ PDF だけの閲覧ウィンドウ</text>
+  <text class="note" x="689" y="386" text-anchor="middle">拡大・検索・印刷・注釈はブラウザ標準の PDF ビューアーで</text>
+</svg>
