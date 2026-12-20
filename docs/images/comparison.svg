@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">通常のブラウザと Browser PDF Viewer の比較</title>
+  <desc id="desc">左は通常のブラウザで PDF を開いた場合で、タブ、アドレスバー、ブックマークバーが表示される。右は Browser PDF Viewer で開いた場合で、タイトルバーと PDF ツールバーだけが表示され、閲覧領域が広い。</desc>
+  <defs>
+    <symbol id="pdf-icon" viewBox="0 0 256 256">
+      <path d="M46 22 H168 L213 66 V233 H46 Z" fill="#fff" stroke="#25262B" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M168 22 V66 H213 Z" fill="#E4E7F0" stroke="#25262B" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="24" y="80" width="208" height="112" rx="5" fill="#B0263E"/>
+      <rect x="96" y="116" width="64" height="16" fill="#fff"/>
+      <rect x="96" y="148" width="48" height="16" fill="#fff"/>
+    </symbol>
+    <!-- PDF toolbar, 400 x 26 -->
+    <g id="pdf-toolbar">
+      <rect width="400" height="26" fill="#3B3B3B"/>
+      <g stroke="#E6E6E6" stroke-width="1.5" fill="none" stroke-linecap="round">
+        <path d="M12 9 H22 M12 13 H22 M12 17 H22"/>
+        <path d="M36 8 L40 18 L44 8"/>
+        <path d="M56 8 H64 M60 8 V18"/>
+        <path d="M150 13 H158"/>
+        <path d="M172 13 H180 M176 9 V17"/>
+        <rect x="194" y="6" width="18" height="14" rx="2" fill="#2A2A2A"/>
+        <circle cx="336" cy="12" r="4.5"/>
+        <path d="M339.5 15.5 L343 19"/>
+        <rect x="354" y="8" width="11" height="9" rx="1"/>
+        <path d="M380 13 h0.5 M385 13 h0.5 M390 13 h0.5" stroke-width="2.2"/>
+      </g>
+    </g>
+    <!-- PDF page lines -->
+    <g id="page-lines">
+      <rect x="0" y="0" width="110" height="10" rx="2" fill="#B0263E"/>
+      <g fill="#C9CDD4">
+        <rect x="0" y="24" width="176" height="6" rx="2"/>
+        <rect x="0" y="38" width="166" height="6" rx="2"/>
+        <rect x="0" y="52" width="176" height="6" rx="2"/>
+        <rect x="0" y="66" width="130" height="6" rx="2"/>
+        <rect x="0" y="90" width="176" height="6" rx="2"/>
+        <rect x="0" y="104" width="158" height="6" rx="2"/>
+        <rect x="0" y="118" width="176" height="6" rx="2"/>
+        <rect x="0" y="132" width="110" height="6" rx="2"/>
+        <rect x="0" y="156" width="176" height="6" rx="2"/>
+        <rect x="0" y="170" width="146" height="6" rx="2"/>
+        <rect x="0" y="184" width="176" height="6" rx="2"/>
+      </g>
+    </g>
+    <g id="win-controls" stroke="#25262B" stroke-width="1.4" fill="none">
+      <line x1="0" y1="0" x2="9" y2="0"/>
+      <rect x="22" y="-5" width="9" height="9"/>
+      <path d="M44 -5 L53 4 M53 -5 L44 4"/>
+    </g>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1B1F2A" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="content-left"><rect x="0" y="108" width="400" height="212"/></clipPath>
+    <clipPath id="content-right"><rect x="0" y="54" width="400" height="266"/></clipPath>
+  </defs>
+
+  <style>
+    text { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", "Hiragino Sans", "Noto Sans JP", sans-serif; fill: #25262B; }
+    .heading { font-size: 18px; font-weight: 700; }
+    .sub { font-size: 14px; fill: #5B616E; }
+    .small { font-size: 11px; }
+    .label-bad { font-size: 13px; font-weight: 700; fill: #8A5A00; }
+    .label-good { font-size: 13px; font-weight: 700; fill: #1E7A46; }
+    .point { font-size: 14px; }
+  </style>
+
+  <rect width="960" height="460" rx="16" fill="#F6F7F9"/>
+
+  <!-- ============ Left: ordinary browser ============ -->
+  <text class="heading" x="250" y="40" text-anchor="middle">通常のブラウザで開くと</text>
+  <g transform="translate(50 60)">
+    <g filter="url(#shadow)">
+      <rect width="400" height="320" rx="6" fill="#323232"/>
+      <!-- tab strip -->
+      <path d="M0 6 A6 6 0 0 1 6 0 H394 A6 6 0 0 1 400 6 V34 H0 Z" fill="#DADDE3"/>
+      <path d="M8 34 V12 A4 4 0 0 1 12 8 H128 A4 4 0 0 1 132 12 V34 Z" fill="#F3F4F6"/>
+      <text class="small" x="18" y="26">メール</text>
+      <path d="M134 34 V12 A4 4 0 0 1 138 8 H254 A4 4 0 0 1 258 12 V34 Z" fill="#fff"/>
+      <use href="#pdf-icon" x="142" y="13" width="15" height="15"/>
+      <text class="small" x="162" y="26">sample.pdf</text>
+      <text class="small" x="272" y="26" style="font-size:15px">+</text>
+      <use href="#win-controls" x="330" y="17"/>
+      <!-- address bar -->
+      <rect y="34" width="400" height="30" fill="#fff"/>
+      <g stroke="#5B616E" stroke-width="1.4" fill="none" stroke-linecap="round">
+        <path d="M18 49 H8 M12 45 L8 49 L12 53"/>
+        <path d="M28 49 H38 M34 45 L38 49 L34 53"/>
+        <path d="M56 44 A6 6 0 1 0 60 49"/>
+      </g>
+      <rect x="72" y="40" width="270" height="18" rx="9" fill="#EEF0F3"/>
+      <text class="small" x="84" y="53" style="fill:#5B616E">file:///…/sample.pdf</text>
+      <g fill="#5B616E">
+        <circle cx="360" cy="49" r="5" fill="none" stroke="#5B616E" stroke-width="1.4"/>
+        <circle cx="380" cy="49" r="1.3"/><circle cx="385" cy="49" r="1.3"/><circle cx="390" cy="49" r="1.3"/>
+      </g>
+      <!-- bookmark bar -->
+      <rect y="64" width="400" height="18" fill="#fff"/>
+      <line x1="0" y1="82" x2="400" y2="82" stroke="#E1E4E8"/>
+      <g fill="#C9CDD4">
+        <rect x="10" y="70" width="44" height="6" rx="3"/>
+        <rect x="64" y="70" width="58" height="6" rx="3"/>
+        <rect x="132" y="70" width="38" height="6" rx="3"/>
+        <rect x="180" y="70" width="52" height="6" rx="3"/>
+      </g>
+      <use href="#pdf-toolbar" x="0" y="82"/>
+      <g clip-path="url(#content-left)">
+        <rect x="86" y="118" width="228" height="260" fill="#fff"/>
+        <use href="#page-lines" x="112" y="140"/>
+      </g>
+    </g>
+    <!-- highlights -->
+    <rect x="-4" y="-4" width="408" height="90" rx="8" fill="#F2B33D" fill-opacity="0.16" stroke="#E0A020" stroke-width="2" stroke-dasharray="6 4"/>
+  </g>
+  <text class="point" x="70" y="412">⚠ タブ・アドレスバー・ブックマークが場所を取る</text>
+  <text class="point" x="70" y="436">⚠ 普段のブラウザのタブや履歴と混ざる</text>
+
+  <!-- ============ Right: Browser PDF Viewer ============ -->
+  <text class="heading" x="710" y="40" text-anchor="middle">Browser PDF Viewer で開くと</text>
+  <g transform="translate(510 60)">
+    <g filter="url(#shadow)">
+      <rect width="400" height="320" rx="6" fill="#323232"/>
+      <path d="M0 6 A6 6 0 0 1 6 0 H394 A6 6 0 0 1 400 6 V28 H0 Z" fill="#1F6FC5"/>
+      <use href="#pdf-icon" x="8" y="5" width="18" height="18"/>
+      <text class="small" x="32" y="19" style="fill:#fff;font-size:12px">sample.pdf</text>
+      <g stroke="#fff" stroke-width="1.4" fill="none">
+        <line x1="338" y1="14" x2="347" y2="14"/>
+        <rect x="360" y="9" width="9" height="9"/>
+        <path d="M382 9 L391 18 M391 9 L382 18"/>
+      </g>
+      <use href="#pdf-toolbar" x="0" y="28"/>
+      <g clip-path="url(#content-right)">
+        <rect x="86" y="64" width="228" height="300" fill="#fff"/>
+        <use href="#page-lines" x="112" y="86"/>
+      </g>
+    </g>
+    <rect x="-4" y="-4" width="408" height="62" rx="8" fill="#3DBA74" fill-opacity="0.12" stroke="#2E9E5E" stroke-width="2" stroke-dasharray="6 4"/>
+  </g>
+  <text class="point" x="530" y="412">✔ タイトルバーと PDF ツールバーだけ。表示領域が広い</text>
+  <text class="point" x="530" y="436">✔ 専用プロファイルで普段のブラウザと分離（初期設定）</text>
+</svg>

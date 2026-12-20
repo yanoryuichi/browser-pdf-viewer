@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">PDF の既定アプリに登録する流れ</title>
+  <desc id="desc">register.ps1 を実行し、Windows の設定で PDF の既定アプリに Browser PDF Viewer を選ぶと、PDF ファイルが専用アイコンで表示され、ダブルクリックで開けるようになる。</desc>
+  <defs>
+    <symbol id="pdf-icon" viewBox="0 0 256 256">
+      <path d="M46 22 H168 L213 66 V233 H46 Z" fill="#fff" stroke="#25262B" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M168 22 V66 H213 Z" fill="#E4E7F0" stroke="#25262B" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="24" y="80" width="208" height="112" rx="5" fill="#B0263E"/>
+      <rect x="96" y="116" width="64" height="16" fill="#fff"/>
+      <rect x="96" y="148" width="48" height="16" fill="#fff"/>
+    </symbol>
+    <symbol id="app-icon" viewBox="0 0 256 256">
+      <rect x="20" y="39" width="216" height="178" rx="20" fill="#fff" stroke="#25262B" stroke-width="7"/>
+      <path d="M20 59 A20 20 0 0 1 40 39 H216 A20 20 0 0 1 236 59 V80 H20 Z" fill="#25262B"/>
+      <rect x="196" y="52" width="16" height="16" fill="#fff"/>
+      <rect x="92" y="100" width="72" height="88" rx="5" fill="#B0263E"/>
+      <rect x="104" y="124" width="48" height="14" fill="#fff"/>
+      <rect x="104" y="152" width="36" height="14" fill="#fff"/>
+    </symbol>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#8A8F99"/>
+    </marker>
+    <linearGradient id="desktop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16305C"/>
+      <stop offset="1" stop-color="#0C1A36"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    text { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", "Hiragino Sans", "Noto Sans JP", sans-serif; fill: #25262B; }
+    .title { font-size: 15px; font-weight: 700; }
+    .muted { font-size: 12px; fill: #5B616E; }
+    .code { font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace; font-size: 13px; fill: #E6E6E6; }
+    .num { font-size: 12px; font-weight: 700; fill: #fff; }
+  </style>
+
+  <rect width="960" height="280" rx="16" fill="#F6F7F9"/>
+
+  <!-- Step 1: register.ps1 -->
+  <g transform="translate(30 40)">
+    <circle cx="12" cy="12" r="12" fill="#B0263E"/><text class="num" x="12" y="16" text-anchor="middle">1</text>
+    <text class="title" x="32" y="17">登録スクリプトを実行</text>
+    <rect x="0" y="40" width="250" height="96" rx="6" fill="#1E1E1E"/>
+    <circle cx="14" cy="52" r="3.5" fill="#5B616E"/><circle cx="26" cy="52" r="3.5" fill="#5B616E"/><circle cx="38" cy="52" r="3.5" fill="#5B616E"/>
+    <text class="code" x="14" y="82"><tspan fill="#6CB6FF">PS&gt;</tspan> .\register.ps1</text>
+    <text class="code" x="14" y="106" style="fill:#8BD49C;font-size:11px">Browser PDF Viewer is available</text>
+    <text class="code" x="14" y="122" style="fill:#8BD49C;font-size:11px">in Windows Default apps settings.</text>
+    <text class="muted" x="0" y="164">現在のユーザーのみ・管理者権限は不要</text>
+  </g>
+  <line x1="292" y1="128" x2="330" y2="128" stroke="#8A8F99" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: Windows settings -->
+  <g transform="translate(340 40)">
+    <circle cx="12" cy="12" r="12" fill="#B0263E"/><text class="num" x="12" y="16" text-anchor="middle">2</text>
+    <text class="title" x="32" y="17">既定のアプリで選択</text>
+    <rect x="0" y="40" width="250" height="96" rx="6" fill="#fff" stroke="#D5D9E0"/>
+    <text class="muted" x="14" y="62">設定 › アプリ › 既定のアプリ</text>
+    <rect x="12" y="74" width="226" height="48" rx="6" fill="#F0F4FA" stroke="#7FA6DA"/>
+    <text x="24" y="103" style="font-size:14px;font-weight:700">.pdf</text>
+    <use href="#app-icon" x="70" y="82" width="32" height="32"/>
+    <text x="108" y="103" style="font-size:13px">Browser PDF Viewer</text>
+    <text class="muted" x="0" y="164">選択はユーザーが Windows の設定で行います</text>
+  </g>
+  <line x1="602" y1="128" x2="640" y2="128" stroke="#8A8F99" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: desktop icon -->
+  <g transform="translate(650 40)">
+    <circle cx="12" cy="12" r="12" fill="#B0263E"/><text class="num" x="12" y="16" text-anchor="middle">3</text>
+    <text class="title" x="32" y="17">専用アイコンで表示</text>
+    <rect x="0" y="40" width="280" height="96" rx="6" fill="url(#desktop)"/>
+    <g fill="#9FC2FF" fill-opacity="0.55">
+      <circle cx="22" cy="58" r="1.2"/><circle cx="60" cy="120" r="1"/><circle cx="250" cy="60" r="1.3"/>
+      <circle cx="262" cy="118" r="1"/><circle cx="96" cy="70" r="0.9"/><circle cx="200" cy="124" r="1.1"/>
+      <circle cx="36" cy="100" r="0.8"/><circle cx="230" cy="90" r="0.9"/>
+    </g>
+    <use href="#pdf-icon" x="54" y="50" width="54" height="54"/>
+    <text x="81" y="124" text-anchor="middle" style="font-size:12px;fill:#fff">sample.pdf</text>
+    <use href="#pdf-icon" x="172" y="50" width="54" height="54"/>
+    <text x="199" y="124" text-anchor="middle" style="font-size:12px;fill:#fff">manual.pdf</text>
+    <text class="muted" x="0" y="164">ダブルクリックで閲覧ウィンドウが開きます</text>
+  </g>
+
+  <text class="muted" x="480" y="252" text-anchor="middle">解除は unregister.ps1。既定アプリにしている場合は、先に Windows の設定で別の PDF アプリを選んでください。</text>
+</svg>
