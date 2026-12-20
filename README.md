@@ -25,9 +25,10 @@ A lightweight PDF viewer for Windows powered by Microsoft Edge and Google Chrome
 
 ## クイックスタート
 
-1. 配布 ZIP の中身を、使い続けるフォルダーにすべて展開します。
-2. `BrowserPdfViewer.exe` をダブルクリックし、表示されたダイアログで PDF を選びます。
-3. PDF をダブルクリックで開きたい場合は、[PDF の既定アプリに登録する](#pdf-の既定アプリに登録する) の手順を行います。
+1. [Releases](https://github.com/yanoryuichi/browser-pdf-viewer/releases/latest) から配布 ZIP をダウンロードします。
+2. ZIP の中身を、使い続けるフォルダーにすべて展開します。
+3. `BrowserPdfViewer.exe` をダブルクリックし、表示されたダイアログで PDF を選びます。
+4. PDF をダブルクリックで開きたい場合は、[PDF の既定アプリに登録する](#pdf-の既定アプリに登録する) の手順を行います。
 
 PowerShell から直接開く場合は、PDF のパスを 1 つ指定します。`#` や `%` を含むファイル名も開けます。
 
